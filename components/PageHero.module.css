@@ -1,0 +1,79 @@
+.hero {
+  position: relative;
+  width: 100%;
+  padding: 120px 32px;
+  background-color: var(--paper); /* Solid light base */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('/hero-bg.png'); /* Placeholder banner image */
+  background-size: cover;
+  background-position: center;
+  opacity: 0.12; /* Faded/washed out effect (10-15%) */
+  pointer-events: none;
+}
+
+.heroOverlay {
+  display: none; /* Removed since we are using the pseudo-element technique for opacity */
+}
+
+.heroContent {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 800px;
+}
+
+.breadcrumb {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--navy-500);
+  margin-bottom: 24px;
+}
+
+.statBadge {
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--navy-900);
+  color: var(--white);
+  padding: 6px 16px;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 24px;
+  border-radius: 4px;
+}
+
+.badgeIconWrapper {
+  display: flex;
+  align-items: center;
+  margin-right: 8px;
+}
+
+.heroTitle {
+  font-family: var(--font-heading);
+  font-size: 48px;
+  font-weight: 600;
+  color: var(--navy-900);
+  letter-spacing: -0.01em;
+  margin-bottom: 24px;
+}
+
+.heroIntro {
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--ink);
+}

@@ -1,0 +1,116 @@
+[
+  {
+    "route": "/",
+    "consoleErrors": [
+      "Failed to load: net::ERR_ABORTED at http://localhost:3007/"
+    ],
+    "hydrationWarnings": [],
+    "hasOverlay": false,
+    "links": [],
+    "issues": [
+      "Main element is empty"
+    ]
+  },
+  {
+    "route": "/about",
+    "consoleErrors": [],
+    "hydrationWarnings": [],
+    "hasOverlay": false,
+    "links": [],
+    "issues": []
+  },
+  {
+    "route": "/leadership",
+    "consoleErrors": [],
+    "hydrationWarnings": [],
+    "hasOverlay": false,
+    "links": [],
+    "issues": [
+      "Link without proper href (\"\": #)",
+      "Link without proper href (\"\": #)",
+      "Link without proper href (\"\": #)",
+      "Link without proper href (\"\": #)",
+      "Link without proper href (\"\": #)",
+      "Link without proper href (\"\": #)",
+      "Link without proper href (\"\": #)",
+      "Link without proper href (\"\": #)",
+      "Link without proper href (\"\": #)"
+    ]
+  },
+  {
+    "route": "/awards-certification",
+    "consoleErrors": [],
+    "hydrationWarnings": [],
+    "hasOverlay": false,
+    "links": [],
+    "issues": []
+  },
+  {
+    "route": "/manufacturing",
+    "consoleErrors": [],
+    "hydrationWarnings": [],
+    "hasOverlay": false,
+    "links": [],
+    "issues": []
+  },
+  {
+    "route": "/solutions/epc",
+    "consoleErrors": [],
+    "hydrationWarnings": [],
+    "hasOverlay": false,
+    "links": [],
+    "issues": []
+  },
+  {
+    "route": "/solutions/energy-storage",
+    "consoleErrors": [],
+    "hydrationWarnings": [],
+    "hasOverlay": false,
+    "links": [],
+    "issues": []
+  },
+  {
+    "route": "/solutions/green-hydrogen",
+    "consoleErrors": [],
+    "hydrationWarnings": [],
+    "hasOverlay": false,
+    "links": [],
+    "issues": []
+  },
+  {
+    "route": "/life-at-company",
+    "consoleErrors": [],
+    "hydrationWarnings": [],
+    "hasOverlay": false,
+    "links": [],
+    "issues": []
+  },
+  {
+    "route": "/career",
+    "consoleErrors": [],
+    "hydrationWarnings": [],
+    "hasOverlay": false,
+    "links": [],
+    "issues": []
+  },
+  {
+    "route": "/network",
+    "consoleErrors": [],
+    "hydrationWarnings": [],
+    "hasOverlay": false,
+    "links": [],
+    "issues": []
+  },
+  {
+    "route": "/contact",
+    "consoleErrors": [],
+    "hydrationWarnings": [],
+    "hasOverlay": false,
+    "links": [],
+    "issues": [
+      "Link without proper href (\"\": #)",
+      "Link without proper href (\"\": #)",
+      "Link without proper href (\"\": #)"
+    ]
+  }
+]

@@ -1,0 +1,78 @@
+.footer {
+  padding: 44px 0;
+  background: var(--paper);
+  border-top: 1px solid var(--line);
+}
+
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.footRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.logoContainer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.logoText {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 19px;
+  color: var(--navy-900);
+  display: flex;
+  align-items: center;
+}
+
+.logoText::before {
+  content: "◆";
+  color: var(--navy-500);
+  font-size: 14px;
+  margin-right: 8px;
+}
+
+.footLinks {
+  display: flex;
+  gap: 26px;
+  font-size: 13.5px;
+  color: #5a7378;
+  font-weight: 500;
+}
+
+.footLinks a {
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footLinks a:hover {
+  color: var(--navy-900);
+}
+
+.copyright {
+  font-size: 12.5px;
+  color: #8ca3a7;
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 900px) {
+  .footRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+  .footLinks {
+    flex-wrap: wrap;
+  }
+}

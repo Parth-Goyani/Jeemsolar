@@ -1,0 +1,37 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background-color: #0f172a; /* Dark Navy */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* pointer-events is handled by Framer Motion variants */
+}
+
+.logoTextContainer {
+  display: flex;
+  overflow: hidden;
+}
+
+.logoLetter {
+  color: #f59e0b; /* Amber */
+  font-size: 3.5rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+@media (max-width: 768px) {
+  .logoLetter {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .logoLetter {
+    font-size: 2rem;
+  }
+}

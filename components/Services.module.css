@@ -1,0 +1,161 @@
+.section {
+  padding: 100px 0;
+  background-color: var(--white);
+}
+
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.header {
+  margin-bottom: 48px;
+  text-align: center;
+}
+
+.eyebrow {
+  color: var(--navy-500);
+  margin-bottom: 24px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-weight: 500;
+  display: block;
+}
+
+.heading {
+  font-family: var(--font-heading);
+  font-size: 40px;
+  color: var(--navy-900);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+}
+
+.tabSelector {
+  display: flex;
+  justify-content: center;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 56px;
+  flex-wrap: wrap;
+}
+
+.tabBtn {
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 16px 24px;
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-bottom: -1px; /* Overlap border-bottom */
+}
+
+.tabBtn:hover {
+  color: var(--navy-900);
+}
+
+.activeTab {
+  color: var(--navy-900);
+  border-bottom-color: var(--navy-900);
+}
+
+.tabContentWrapper {
+  min-height: 400px; /* Keep height stable during animation */
+}
+
+.tabContent {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.reverse {
+  direction: rtl; /* simple way to reverse columns visually */
+}
+
+.reverse > * {
+  direction: ltr; /* reset content direction */
+}
+
+@media (max-width: 768px) {
+  .tabContent {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .reverse {
+    direction: ltr;
+  }
+}
+
+.imageCol {
+  width: 100%;
+}
+
+.imagePlaceholder {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background-color: var(--paper);
+  border: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #94a3b8;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.textCol {
+  display: flex;
+  flex-direction: column;
+}
+
+.contentHeading {
+  font-family: var(--font-heading);
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--navy-900);
+  margin-bottom: 32px;
+  line-height: 1.2;
+}
+
+.checklist {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 40px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.checkItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  font-size: 16px;
+  color: var(--ink);
+}
+
+.checkIcon {
+  color: #ffffff;
+  background-color: var(--navy-900);
+  border-radius: 50%;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.moreBtn {
+  align-self: flex-start;
+}

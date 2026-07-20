@@ -1,0 +1,230 @@
+[
+  {
+    "page": "/",
+    "issues": [
+      {
+        "issue": "Page load error: net::ERR_ABORTED at http://localhost:3000/",
+        "severity": "Critical"
+      }
+    ]
+  },
+  {
+    "page": "/about",
+    "issues": [
+      {
+        "issue": "404 Dead link: /products",
+        "severity": "Critical"
+      },
+      {
+        "issue": "404 Dead link: /contact",
+        "severity": "Critical"
+      },
+      {
+        "issue": "404 Dead link: /projects",
+        "severity": "Critical"
+      },
+      {
+        "issue": "404 Dead link: /services",
+        "severity": "Critical"
+      },
+      {
+        "issue": "404 Dead link: /blog",
+        "severity": "Critical"
+      },
+      {
+        "issue": "404 Dead link: /faq",
+        "severity": "Critical"
+      },
+      {
+        "issue": "404 Dead link: /support",
+        "severity": "Critical"
+      },
+      {
+        "issue": "404 Dead link: /terms",
+        "severity": "Critical"
+      },
+      {
+        "issue": "404 Dead link: /privacy",
+        "severity": "Critical"
+      },
+      {
+        "issue": "404 Dead link: /careers",
+        "severity": "Critical"
+      },
+      {
+        "issue": "1 link(s) point to '#' or are empty",
+        "severity": "Visual"
+      }
+    ]
+  },
+  {
+    "page": "/leadership",
+    "issues": [
+      {
+        "issue": "Page load failed with status 500",
+        "severity": "Critical"
+      },
+      {
+        "issue": "Console Error logged",
+        "severity": "Minor"
+      },
+      {
+        "issue": "Console Error logged",
+        "severity": "Minor"
+      }
+    ]
+  },
+  {
+    "page": "/awards-certification",
+    "issues": [
+      {
+        "issue": "Page load failed with status 500",
+        "severity": "Critical"
+      },
+      {
+        "issue": "Console Error logged",
+        "severity": "Minor"
+      },
+      {
+        "issue": "Console Error logged",
+        "severity": "Minor"
+      }
+    ]
+  },
+  {
+    "page": "/manufacturing",
+    "issues": [
+      {
+        "issue": "Page load failed with status 500",
+        "severity": "Critical"
+      },
+      {
+        "issue": "Console Error logged",
+        "severity": "Minor"
+      },
+      {
+        "issue": "Console Error logged",
+        "severity": "Minor"
+      }
+    ]
+  },
+  {
+    "page": "/solutions/epc",
+    "issues": [
+      {
+        "issue": "Page load failed with status 500",
+        "severity": "Critical"
+      },
+      {
+        "issue": "Console Error logged",
+        "severity": "Minor"
+      },
+      {
+        "issue": "Console Error logged",
+        "severity": "Minor"
+      }
+    ]
+  },
+  {
+    "page": "/solutions/energy-storage",
+    "issues": [
+      {
+        "issue": "Page load failed with status 500",
+        "severity": "Critical"
+      },
+      {
+        "issue": "Console Error logged",
+        "severity": "Minor"
+      },
+      {
+        "issue": "Console Error logged",
+        "severity": "Minor"
+      }
+    ]
+  },
+  {
+    "page": "/solutions/green-hydrogen",
+    "issues": [
+      {
+        "issue": "Page load failed with status 500",
+        "severity": "Critical"
+      },
+      {
+        "issue": "Console Error logged",
+        "severity": "Minor"
+      },
+      {
+        "issue": "Console Error logged",
+        "severity": "Minor"
+      }
+    ]
+  },
+  {
+    "page": "/life-at-company",
+    "issues": [
+      {
+        "issue": "Page load failed with status 500",
+        "severity": "Critical"
+      },
+      {
+        "issue": "Console Error logged",
+        "severity": "Minor"
+      },
+      {
+        "issue": "Console Error logged",
+        "severity": "Minor"
+      }
+    ]
+  },
+  {
+    "page": "/career",
+    "issues": [
+      {
+        "issue": "Page load failed with status 500",
+        "severity": "Critical"
+      },
+      {
+        "issue": "Console Error logged",
+        "severity": "Minor"
+      },
+      {
+        "issue": "Console Error logged",
+        "severity": "Minor"
+      }
+    ]
+  },
+  {
+    "page": "/network",
+    "issues": [
+      {
+        "issue": "Page load failed with status 500",
+        "severity": "Critical"
+      },
+      {
+        "issue": "Console Error logged",
+        "severity": "Minor"
+      },
+      {
+        "issue": "Console Error logged",
+        "severity": "Minor"
+      }
+    ]
+  },
+  {
+    "page": "/contact",
+    "issues": [
+      {
+        "issue": "Page load failed with status 500",
+        "severity": "Critical"
+      },
+      {
+        "issue": "Console Error logged",
+        "severity": "Minor"
+      },
+      {
+        "issue": "Console Error logged",
+        "severity": "Minor"
+      }
+    ]
+  }
+]

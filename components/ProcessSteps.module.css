@@ -1,0 +1,167 @@
+.section {
+  padding: 100px 0;
+  background-color: var(--white);
+}
+
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 64px auto;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--navy-500);
+  display: block;
+  margin-bottom: 16px;
+}
+
+.heading {
+  font-family: var(--font-heading);
+  font-size: 36px;
+  font-weight: 600;
+  color: var(--navy-900);
+  letter-spacing: -0.01em;
+  margin-bottom: 24px;
+}
+
+.intro {
+  font-size: 16px;
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+.stepsWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+.stepRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.stepRow.reversed .imageCol {
+  order: 2;
+}
+
+.stepRow.reversed .contentCol {
+  order: 1;
+}
+
+@media (max-width: 900px) {
+  .stepRow, .stepRow.reversed {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .stepRow.reversed .imageCol {
+    order: 1;
+  }
+  .stepRow.reversed .contentCol {
+    order: 2;
+  }
+}
+
+.imageWrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  overflow: hidden;
+  background-color: var(--paper);
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.contentCol {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.stepNumber {
+  font-family: var(--font-mono);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--navy-500);
+  margin-bottom: 16px;
+  border: 1px solid var(--navy-900);
+  padding: 4px 12px;
+  display: inline-block;
+}
+
+.stepTitle {
+  font-family: var(--font-heading);
+  font-size: 32px;
+  font-weight: 600;
+  color: var(--navy-900);
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+
+.tagsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--navy-900);
+  background-color: var(--paper);
+  border: 1px solid var(--line);
+  padding: 4px 12px;
+  border-radius: 100px;
+}
+
+.stepDesc {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink);
+  margin-bottom: 32px;
+}
+
+.checklist {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.checklistItem {
+  display: flex;
+  align-items: center;
+  font-size: 15px;
+  color: var(--navy-900);
+  font-weight: 500;
+}
+
+.checkIcon {
+  width: 18px;
+  height: 18px;
+  color: var(--navy-500);
+  margin-right: 12px;
+}

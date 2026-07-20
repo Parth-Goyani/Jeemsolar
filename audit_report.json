@@ -1,0 +1,95 @@
+{
+  "/": {
+    "error": "net::ERR_ABORTED at http://localhost:3000/"
+  },
+  "/about": {
+    "h1Count": 1,
+    "headingHierarchy": [
+      "Skipped from H2 to H4: \"Useful Links\""
+    ],
+    "imagesWithoutAlt": [],
+    "poorLinkText": []
+  },
+  "/leadership": {
+    "h1Count": 1,
+    "headingHierarchy": [
+      "Skipped from H2 to H4: \"Useful Links\""
+    ],
+    "imagesWithoutAlt": [],
+    "poorLinkText": []
+  },
+  "/awards-certification": {
+    "h1Count": 1,
+    "headingHierarchy": [
+      "Skipped from H2 to H4: \"Useful Links\""
+    ],
+    "imagesWithoutAlt": [],
+    "poorLinkText": []
+  },
+  "/manufacturing": {
+    "h1Count": 1,
+    "headingHierarchy": [
+      "Skipped from H2 to H4: \"Useful Links\""
+    ],
+    "imagesWithoutAlt": [],
+    "poorLinkText": []
+  },
+  "/solutions/epc": {
+    "h1Count": 1,
+    "headingHierarchy": [
+      "Skipped from H2 to H4: \"Useful Links\""
+    ],
+    "imagesWithoutAlt": [],
+    "poorLinkText": []
+  },
+  "/solutions/energy-storage": {
+    "h1Count": 1,
+    "headingHierarchy": [
+      "Skipped from H2 to H4: \"Useful Links\""
+    ],
+    "imagesWithoutAlt": [],
+    "poorLinkText": []
+  },
+  "/solutions/green-hydrogen": {
+    "h1Count": 1,
+    "headingHierarchy": [
+      "Skipped from H2 to H4: \"Useful Links\""
+    ],
+    "imagesWithoutAlt": [],
+    "poorLinkText": []
+  },
+  "/life-at-company": {
+    "h1Count": 1,
+    "headingHierarchy": [
+      "Skipped from H1 to H3: \"Innovation First\"",
+      "Skipped from H2 to H4: \"Useful Links\""
+    ],
+    "imagesWithoutAlt": [],
+    "poorLinkText": []
+  },
+  "/career": {
+    "h1Count": 1,
+    "headingHierarchy": [
+      "Skipped from H1 to H3: \"Impactful Work\"",
+      "Skipped from H2 to H4: \"Useful Links\""
+    ],
+    "imagesWithoutAlt": [],
+    "poorLinkText": []
+  },
+  "/network": {
+    "h1Count": 1,
+    "headingHierarchy": [
+      "Skipped from H2 to H4: \"Useful Links\""
+    ],
+    "imagesWithoutAlt": [],
+    "poorLinkText": []
+  },
+  "/contact": {
+    "h1Count": 1,
+    "headingHierarchy": [
+      "Skipped from H1 to H4: \"Useful Links\""
+    ],
+    "imagesWithoutAlt": [],
+    "poorLinkText": []
+  }
+}

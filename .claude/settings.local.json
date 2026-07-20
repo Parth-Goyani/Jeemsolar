@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx --yes create-next-app@latest . --typescript --tailwind --app --eslint --src-dir=false --import-alias \"@/*\" --use-npm --no-git)",
+      "Bash(rm -f package.json)",
+      "Bash(npx --yes create-next-app@14 . --typescript --tailwind --app --eslint --src-dir=false --import-alias \"@/*\" --use-npm)",
+      "Read(//c/Users/hp/AppData/Local/Temp/**)",
+      "Bash(rm -rf jeem-energy-solar)",
+      "Bash(CI=true npx --yes create-next-app@14 jeem-energy-solar --typescript --tailwind --app --eslint --no-src-dir --import-alias \"@/*\" --use-npm)",
+      "Read(//c/Users/hp/AppData/Local/Temp/jeem-energy-solar/**)",
+      "Bash(rm -rf .git)",
+      "Bash(ls -la /c/Users/hp/AppData/Local/Temp/jeem-energy-solar/)",
+      "Bash(node -e \"const icons=require\\('lucide-react'\\); console.log\\(Object.keys\\(icons\\).filter\\(k=>/linkedin|twitter|facebook|instagram|x$/i.test\\(k\\)\\)\\)\")"
+    ]
+  }
+}

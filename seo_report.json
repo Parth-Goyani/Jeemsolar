@@ -1,0 +1,138 @@
+[
+  {
+    "page": "/",
+    "error": "net::ERR_ABORTED at http://localhost:3000/"
+  },
+  {
+    "page": "/about",
+    "data": {
+      "title": "Jeem Energy | Solar Panel Manufacturer, India",
+      "description": "Jeem Energy manufactures high-efficiency solar modules in India, delivering renewable energy solutions for residential, commercial, and utility-scale projects.",
+      "canonical": null,
+      "ogTitle": null,
+      "ogDescription": null,
+      "ogImage": null,
+      "ogUrl": null
+    }
+  },
+  {
+    "page": "/leadership",
+    "data": {
+      "title": "Jeem Energy | Solar Panel Manufacturer, India",
+      "description": "Jeem Energy manufactures high-efficiency solar modules in India, delivering renewable energy solutions for residential, commercial, and utility-scale projects.",
+      "canonical": null,
+      "ogTitle": null,
+      "ogDescription": null,
+      "ogImage": null,
+      "ogUrl": null
+    }
+  },
+  {
+    "page": "/awards-certification",
+    "data": {
+      "title": "Jeem Energy | Solar Panel Manufacturer, India",
+      "description": "Jeem Energy manufactures high-efficiency solar modules in India, delivering renewable energy solutions for residential, commercial, and utility-scale projects.",
+      "canonical": null,
+      "ogTitle": null,
+      "ogDescription": null,
+      "ogImage": null,
+      "ogUrl": null
+    }
+  },
+  {
+    "page": "/manufacturing",
+    "data": {
+      "title": "Jeem Energy | Solar Panel Manufacturer, India",
+      "description": "Jeem Energy manufactures high-efficiency solar modules in India, delivering renewable energy solutions for residential, commercial, and utility-scale projects.",
+      "canonical": null,
+      "ogTitle": null,
+      "ogDescription": null,
+      "ogImage": null,
+      "ogUrl": null
+    }
+  },
+  {
+    "page": "/solutions/epc",
+    "data": {
+      "title": "Jeem Energy | Solar Panel Manufacturer, India",
+      "description": "Jeem Energy manufactures high-efficiency solar modules in India, delivering renewable energy solutions for residential, commercial, and utility-scale projects.",
+      "canonical": null,
+      "ogTitle": null,
+      "ogDescription": null,
+      "ogImage": null,
+      "ogUrl": null
+    }
+  },
+  {
+    "page": "/solutions/energy-storage",
+    "data": {
+      "title": "Jeem Energy | Solar Panel Manufacturer, India",
+      "description": "Jeem Energy manufactures high-efficiency solar modules in India, delivering renewable energy solutions for residential, commercial, and utility-scale projects.",
+      "canonical": null,
+      "ogTitle": null,
+      "ogDescription": null,
+      "ogImage": null,
+      "ogUrl": null
+    }
+  },
+  {
+    "page": "/solutions/green-hydrogen",
+    "data": {
+      "title": "Jeem Energy | Solar Panel Manufacturer, India",
+      "description": "Jeem Energy manufactures high-efficiency solar modules in India, delivering renewable energy solutions for residential, commercial, and utility-scale projects.",
+      "canonical": null,
+      "ogTitle": null,
+      "ogDescription": null,
+      "ogImage": null,
+      "ogUrl": null
+    }
+  },
+  {
+    "page": "/life-at-company",
+    "data": {
+      "title": "Jeem Energy | Solar Panel Manufacturer, India",
+      "description": "Jeem Energy manufactures high-efficiency solar modules in India, delivering renewable energy solutions for residential, commercial, and utility-scale projects.",
+      "canonical": null,
+      "ogTitle": null,
+      "ogDescription": null,
+      "ogImage": null,
+      "ogUrl": null
+    }
+  },
+  {
+    "page": "/career",
+    "data": {
+      "title": "Jeem Energy | Solar Panel Manufacturer, India",
+      "description": "Jeem Energy manufactures high-efficiency solar modules in India, delivering renewable energy solutions for residential, commercial, and utility-scale projects.",
+      "canonical": null,
+      "ogTitle": null,
+      "ogDescription": null,
+      "ogImage": null,
+      "ogUrl": null
+    }
+  },
+  {
+    "page": "/network",
+    "data": {
+      "title": "Jeem Energy | Solar Panel Manufacturer, India",
+      "description": "Jeem Energy manufactures high-efficiency solar modules in India, delivering renewable energy solutions for residential, commercial, and utility-scale projects.",
+      "canonical": null,
+      "ogTitle": null,
+      "ogDescription": null,
+      "ogImage": null,
+      "ogUrl": null
+    }
+  },
+  {
+    "page": "/contact",
+    "data": {
+      "title": "Jeem Energy | Solar Panel Manufacturer, India",
+      "description": "Jeem Energy manufactures high-efficiency solar modules in India, delivering renewable energy solutions for residential, commercial, and utility-scale projects.",
+      "canonical": null,
+      "ogTitle": null,
+      "ogDescription": null,
+      "ogImage": null,
+      "ogUrl": null
+    }
+  }
+]
